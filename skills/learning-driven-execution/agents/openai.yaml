@@ -1,0 +1,6 @@
+interface:
+  display_name: "学习驱动式执行"
+  short_description: "每次执行一个计划任务，验收后复盘并暂停，等待学习确认再推进"
+  default_prompt: "用 $learning-driven-execution 执行计划中的下一个任务，完成复盘后暂停。"
+policy:
+  allow_implicit_invocation: false

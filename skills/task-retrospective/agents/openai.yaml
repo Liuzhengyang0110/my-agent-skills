@@ -1,0 +1,5 @@
+interface:
+  display_name: "任务复盘"
+  short_description: "依据代码、变更和验收证据复盘任务，整理技术原理、面试追问与自测题"
+  default_prompt: "用 $task-retrospective full 复盘刚完成的任务，并给我三道自测题。"
+

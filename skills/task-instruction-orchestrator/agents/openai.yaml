@@ -1,0 +1,4 @@
+interface:
+  display_name: "任务指令编排器"
+  short_description: "从任意项目的改造指令读取任务和依赖，逐项创建独立会话执行并核验交付"
+  default_prompt: "使用 $task-instruction-orchestrator，根据我提供的指令文档，为指定任务或全部任务分别创建新会话，按依赖执行并汇报。"
